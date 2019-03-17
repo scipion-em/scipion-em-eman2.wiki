@@ -38,8 +38,8 @@ In 2018 the plugin was updated to support the latest (at that moment) EMAN2: 2.2
 
 ## Protocols
 
-* boxer (old e2boxer.py)
-* boxer auto (new boxer in 2.21)
+* [boxer (old and new e2boxer.py)](EmanProtBoxing)
+* boxer auto (fully automated new boxer in 2.21)
 * ctf auto
 * initial model
 * reconstruct
