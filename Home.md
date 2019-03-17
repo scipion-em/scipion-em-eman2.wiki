@@ -41,12 +41,12 @@ In 2018 the plugin was updated to support the latest (at that moment) EMAN2: 2.2
 * [boxer (old and new e2boxer.py)](EmanProtBoxing)
 * boxer auto (fully automated new boxer in 2.21)
 * ctf auto
-* initial model
+* [initial model](EmanProtInitModel)
 * reconstruct
 * refine 2d
 * refine 2d bispec
 * refine easy
-* sparx picker
+* [sparx picker](SparxGaussianProtPicking)
 * tilt validate
 
 ## References
